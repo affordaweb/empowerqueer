@@ -12,18 +12,30 @@ export interface Opportunity {
   featured?: boolean;
 }
 
-// Open opportunities verified on official sources November 22, 2026.
+// Open opportunities verified on official sources December 4, 2026.
 export const ALL_OPPORTUNITIES: Opportunity[] = [
   {
-    id: "ilga-world-director-movement-building-2026",
-    title: "Director for Movement Building and Partnerships",
-    org: "ILGA World",
+    id: "roots-of-health-clinic-physician-2026",
+    title: "Clinic Physician",
+    org: "Roots of Health / Ugat ng Kalusugan",
     category: "jobs",
-    description: "A new executive leadership role guiding ILGA World's movement-building work, including cross-movement partnerships, regranting, and monitoring, evaluation, and learning. The post is a global remote position for 18 months, renewable, with a March 2027 start.",
-    location: "Global remote",
-    deadline: "December 4, 2026 at 1:00 PM CET",
-    link: "https://ilga.org/vacancies/job-opportunity-director-movement-building-partnerships/",
-    tags: ["Human Rights", "Movement Building", "Leadership", "Remote"],
+    description: "A full-time physician role providing client-centered HIV, sexual and reproductive health, mental health, and general wellness care in Puerto Princesa City. The post works with the HIV and AIDS Core Team on ART initiation and monitoring, PrEP, STI services, referrals, and DOH reporting.",
+    location: "Puerto Princesa City, Palawan",
+    deadline: "Open - no closing date posted",
+    link: "https://rootsofhealth.org/job-opening-clinic-physician/",
+    tags: ["Physician", "HIV", "Sexual Health", "Palawan"],
+    featured: true,
+  },
+  {
+    id: "roots-of-health-hiv-care-coordinator-2026",
+    title: "HIV Care Coordinator",
+    org: "Roots of Health / Ugat ng Kalusugan",
+    category: "jobs",
+    description: "A full-time case-management role supporting people living with HIV and individuals at risk through pre- and post-test counseling, treatment-adherence follow-up, psychosocial support, and referral coordination with local health facilities and the service delivery network.",
+    location: "Puerto Princesa City, Palawan",
+    deadline: "Open - no closing date posted",
+    link: "https://rootsofhealth.org/job-opening-hiv-care-coordinator/",
+    tags: ["HIV", "Case Management", "Counseling", "Palawan"],
     featured: true,
   },
   {

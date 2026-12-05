@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1400" viewBox="0 0 1400 1400" role="img" aria-label="Colors of Inclusion: Pixels of Resilience. A World AIDS Day 2026 digital poster contest on December 6 at Espasyo by Wagayway Equality, Batangas City.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#150A2B"/>
+      <stop offset="0.5" stop-color="#2A1155"/>
+      <stop offset="1" stop-color="#081A33"/>
+    </linearGradient>
+    <radialGradient id="glowPink" cx="0.12" cy="0.14" r="0.55">
+      <stop offset="0" stop-color="#FF2E88" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FF2E88" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="0.9" cy="0.2" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowYellow" cx="0.82" cy="0.76" r="0.5">
+      <stop offset="0" stop-color="#FFC53D" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#FFC53D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="0.16" cy="0.82" r="0.5">
+      <stop offset="0" stop-color="#34D399" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rainbow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF3B30"/>
+      <stop offset="0.2" stop-color="#FF9500"/>
+      <stop offset="0.4" stop-color="#FFCC00"/>
+      <stop offset="0.6" stop-color="#34C759"/>
+      <stop offset="0.8" stop-color="#007AFF"/>
+      <stop offset="1" stop-color="#AF52DE"/>
+    </linearGradient>
+    <linearGradient id="rainbowText" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF7AB6"/>
+      <stop offset="0.25" stop-color="#FFD166"/>
+      <stop offset="0.5" stop-color="#7CF5C2"/>
+      <stop offset="0.75" stop-color="#7DD3FC"/>
+      <stop offset="1" stop-color="#C4A1FF"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+
+  <rect width="1400" height="1400" fill="url(#bg)"/>
+  <rect width="1400" height="1400" fill="url(#glowPink)"/>
+  <rect width="1400" height="1400" fill="url(#glowCyan)"/>
+  <rect width="1400" height="1400" fill="url(#glowYellow)"/>
+  <rect width="1400" height="1400" fill="url(#glowGreen)"/>
+
+  <!-- Paint dabs -->
+  <g filter="url(#soft)" opacity="0.55">
+    <circle cx="210" cy="330" r="120" fill="#FF2E88"/>
+    <circle cx="1210" cy="300" r="105" fill="#22D3EE"/>
+    <circle cx="1210" cy="1110" r="110" fill="#FFC53D"/>
+    <circle cx="190" cy="1130" r="100" fill="#34D399"/>
+  </g>
+
+  <g opacity="0.9">
+    <circle cx="150" cy="600" r="9" fill="#FFD166"/>
+    <circle cx="180" cy="648" r="6" fill="#7CF5C2"/>
+    <circle cx="1240" cy="600" r="9" fill="#7DD3FC"/>
+    <circle cx="1272" cy="650" r="6" fill="#FF7AB6"/>
+    <circle cx="114" cy="897" r="6" fill="#C4A1FF"/>
+    <circle cx="1284" cy="897" r="6" fill="#FFD166"/>
+  </g>
+
+  <!-- Rainbow arc -->
+  <path d="M 130 1040 C 380 760, 1020 760, 1270 1040" fill="none" stroke="url(#rainbow)" stroke-width="42" stroke-linecap="round" opacity="0.9"/>
+  <path d="M 175 1075 C 410 835, 990 835, 1225 1075" fill="none" stroke="url(#rainbow)" stroke-width="16" stroke-linecap="round" opacity="0.45"/>
+
+  <!-- Brand -->
+  <text x="700" y="132" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" letter-spacing="12" fill="#F5E9FF">WAGAYWAY EQUALITY</text>
+
+  <!-- Edition pill -->
+  <g>
+    <rect x="290" y="176" width="820" height="68" rx="34" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.28"/>
+    <text x="700" y="219" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="3" fill="#FFE29A">WORLD AIDS DAY 2026 · DIGITAL POSTER CONTEST</text>
+  </g>
+
+  <!-- Title -->
+  <text x="700" y="470" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="145" font-weight="900" letter-spacing="2" fill="#FFFFFF">COLORS OF</text>
+  <text x="700" y="655" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="184" font-weight="900" letter-spacing="1" fill="url(#rainbowText)">INCLUSION</text>
+
+  <text x="700" y="758" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="800" letter-spacing="6" fill="#FFD166">PIXELS OF RESILIENCE</text>
+  <text x="700" y="820" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-style="italic" fill="#E9D5FF">Painting Lived Truths, Unlocking Access</text>
+
+  <!-- Divider -->
+  <line x1="360" y1="884" x2="1040" y2="884" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="2"/>
+
+  <!-- Date -->
+  <text x="700" y="986" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="58" font-weight="900" letter-spacing="4" fill="#FFFFFF">DECEMBER 6, 2026</text>
+
+  <!-- Venue -->
+  <text x="700" y="1052" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" letter-spacing="2" fill="#7CF5C2">ESPASYO BY WAGAYWAY EQUALITY</text>
+  <text x="700" y="1096" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#D8CCF0">3F Golden Core Building, Nueva Villa, Alangilan, Batangas City</text>
+
+  <!-- Register -->
+  <g>
+    <rect x="330" y="1160" width="740" height="76" rx="38" fill="#FFFFFF"/>
+    <text x="700" y="1208" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" letter-spacing="1" fill="#2A1155">REGISTER: forms.gle/nRPAUMMZmzWGuEpd6</text>
+  </g>
+
+  <text x="700" y="1290" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="2" fill="#C7B8E6">OPEN TO ARTISTS, ADVOCATES, STUDENTS, AND ALLIES</text>
+</svg>

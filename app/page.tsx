@@ -25,17 +25,17 @@ import {
 import Navbar from "./components/Navbar";
 import { StoryModal } from "./components/Footer";
 
-const BI_VISIBILITY_POST = "https://www.facebook.com/wagaywayequality/posts/pfbid035LuvrEVxpiFwwcgw5E2GBHNNLW9EbofGwMXSMY1cBnwGRrrRLo6shujXKn6XkXjal";
-const BI_VISIBILITY_EXPIRES_AT = Date.parse("2026-09-24T00:00:00+08:00");
+const COLORS_OF_INCLUSION_FORM = "https://forms.gle/nRPAUMMZmzWGuEpd6";
+const COLORS_OF_INCLUSION_EXPIRES_AT = Date.parse("2026-12-07T00:00:00+08:00");
 
-function BisexualVisibilityPopup() {
+function ColorsOfInclusionPopup() {
   const [isOpen, setIsOpen] = useState(false);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     if (
-      Date.now() >= BI_VISIBILITY_EXPIRES_AT ||
-      sessionStorage.getItem("bi-visibility-popup-dismissed") === "1"
+      Date.now() >= COLORS_OF_INCLUSION_EXPIRES_AT ||
+      sessionStorage.getItem("colors-of-inclusion-popup-dismissed") === "1"
     ) {
       return;
     }
@@ -43,7 +43,7 @@ function BisexualVisibilityPopup() {
     const revealTimer = window.setTimeout(() => setIsOpen(true), 0);
     const expiryTimer = window.setTimeout(
       () => setIsOpen(false),
-      BI_VISIBILITY_EXPIRES_AT - Date.now(),
+      COLORS_OF_INCLUSION_EXPIRES_AT - Date.now(),
     );
 
     return () => {
@@ -59,7 +59,7 @@ function BisexualVisibilityPopup() {
     const previousOverflow = document.body.style.overflow;
     const handleKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
-        sessionStorage.setItem("bi-visibility-popup-dismissed", "1");
+        sessionStorage.setItem("colors-of-inclusion-popup-dismissed", "1");
         setIsOpen(false);
       }
     };
@@ -76,7 +76,7 @@ function BisexualVisibilityPopup() {
   }, [isOpen]);
 
   function dismiss() {
-    sessionStorage.setItem("bi-visibility-popup-dismissed", "1");
+    sessionStorage.setItem("colors-of-inclusion-popup-dismissed", "1");
     setIsOpen(false);
   }
 
@@ -90,17 +90,18 @@ function BisexualVisibilityPopup() {
       <div
         role="dialog"
         aria-modal="true"
-        aria-labelledby="bi-visibility-popup-title"
-        aria-describedby="bi-visibility-popup-description"
+        aria-labelledby="colors-of-inclusion-popup-title"
+        aria-describedby="colors-of-inclusion-popup-description"
         className="relative grid max-h-[92vh] w-full max-w-4xl overflow-y-auto rounded-3xl bg-white shadow-2xl md:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] md:overflow-hidden"
         onClick={(event) => event.stopPropagation()}
       >
-        <div className="relative h-56 bg-gradient-to-br from-[#D60270] via-[#9B4F96] to-[#0038A8] sm:h-72 md:h-auto md:min-h-[520px]">
+        <div className="relative h-56 bg-gradient-to-br from-[#1B1035] via-[#2A1155] to-[#0C1B33] sm:h-72 md:h-auto md:min-h-[540px]">
           <Image
-            src="/images/events/bisexual-visibility-day-2026.jpg"
-            alt="Bisexual Visibility Day 2026 poster by Wagayway Equality"
+            src="/images/events/colors-of-inclusion-2026.svg"
+            alt="Colors of Inclusion: Pixels of Resilience poster"
             fill
             priority
+            unoptimized
             sizes="(max-width: 768px) 100vw, 448px"
             className="object-contain"
           />
@@ -111,45 +112,67 @@ function BisexualVisibilityPopup() {
             ref={closeButtonRef}
             type="button"
             onClick={dismiss}
-            aria-label="Close Bisexual Visibility Day announcement"
+            aria-label="Close Colors of Inclusion announcement"
             className="absolute right-4 top-4 flex h-9 w-9 items-center justify-center rounded-full bg-[#F5F0FF] text-[#3A3C51] transition-colors hover:bg-[#E9D5FF] focus:outline-none focus:ring-2 focus:ring-[#7C3AED] focus:ring-offset-2"
           >
             <X size={18} />
           </button>
 
           <div className="mb-5 flex w-fit overflow-hidden rounded-full" aria-hidden="true">
-            <span className="h-1.5 w-10 bg-[#D60270]" />
-            <span className="h-1.5 w-10 bg-[#9B4F96]" />
-            <span className="h-1.5 w-10 bg-[#0038A8]" />
+            <span className="h-1.5 w-10 bg-[#FF3B30]" />
+            <span className="h-1.5 w-10 bg-[#FFCC00]" />
+            <span className="h-1.5 w-10 bg-[#34C759]" />
+            <span className="h-1.5 w-10 bg-[#007AFF]" />
+            <span className="h-1.5 w-10 bg-[#AF52DE]" />
           </div>
           <p className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-[#7C3AED]">
-            September 23, 2026
+            World AIDS Day 2026 &middot; December 6
           </p>
           <h2
-            id="bi-visibility-popup-title"
-            className="mb-4 pr-8 font-serif text-3xl font-bold leading-tight text-[#3A3C51] sm:text-4xl"
+            id="colors-of-inclusion-popup-title"
+            className="mb-2 pr-8 font-serif text-3xl font-bold leading-tight text-[#3A3C51] sm:text-4xl"
           >
-            Bisexual Visibility Day
+            Colors of Inclusion
           </h2>
           <p className="mb-3 text-lg font-semibold text-[#9B4F96]">
-            We see you. We celebrate you.
+            Pixels of Resilience
           </p>
           <p
-            id="bi-visibility-popup-description"
-            className="mb-7 text-sm leading-relaxed text-[#474747] sm:text-base"
+            id="colors-of-inclusion-popup-description"
+            className="mb-5 text-sm leading-relaxed text-[#474747] sm:text-base"
           >
-            Wagayway Equality celebrates every bisexual story and identity. Together,
-            let us keep bisexual people visible, valid, and valued, always.
+            Use your art to challenge stigma and open doors to HIV prevention, testing,
+            treatment, and care. Open to artists, advocates, students, and allies.
           </p>
+
+          <div className="mb-7 space-y-2.5 text-sm text-[#3A3C51]">
+            <div className="flex items-start gap-2">
+              <Calendar size={16} className="mt-0.5 shrink-0 text-[#7C3AED]" />
+              <span>December 6, 2026</span>
+            </div>
+            <div className="flex items-start gap-2">
+              <MapPin size={16} className="mt-0.5 shrink-0 text-[#7C3AED]" />
+              <span>Espasyo by Wagayway Equality, Alangilan, Batangas City</span>
+            </div>
+          </div>
+
           <a
-            href={BI_VISIBILITY_POST}
+            href={COLORS_OF_INCLUSION_FORM}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#1877F2] px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#1565C0] focus:outline-none focus:ring-2 focus:ring-[#1877F2] focus:ring-offset-2 sm:w-fit"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#7C3AED] px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#6D28D9] focus:outline-none focus:ring-2 focus:ring-[#7C3AED] focus:ring-offset-2 sm:w-fit"
           >
-            <Facebook size={17} />
-            View Facebook Post
+            Register for the contest
+            <ArrowRight size={17} />
           </a>
+          <Link
+            href="/events/"
+            onClick={dismiss}
+            className="mt-3 inline-flex w-fit items-center gap-1 text-sm font-semibold text-[#5A4B8A] transition-colors hover:text-[#3A3C51]"
+          >
+            See event details
+            <ChevronRight size={15} />
+          </Link>
         </div>
       </div>
     </div>
@@ -1312,7 +1335,7 @@ export default function Home() {
   return (
     <main className="bg-white min-h-screen">
       <Navbar />
-      <BisexualVisibilityPopup />
+      <ColorsOfInclusionPopup />
       <Hero />
       <Kopisodes />
       <Features />

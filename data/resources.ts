@@ -11,7 +11,7 @@ export interface Resource {
   featured?: boolean;
 }
 
-// Current Philippine-focused and durable resources verified November 22, 2026.
+// Current Philippine-focused and durable resources verified December 4, 2026.
 export const ALL_RESOURCES: Resource[] = [
   {
     id: "balangaw-learning-materials",
@@ -322,5 +322,37 @@ export const ALL_RESOURCES: Resource[] = [
     description: "A UNAIDS feature on youth-led HIV prevention across Asia and the Pacific, including Wagayway Equality's Equality Desk in Batangas City, which connects young people, LGBTQI+ communities, and people living with HIV to screening, referrals, and support.",
     link: "https://unaids.org/en/resources/presscentre/featurestories/2026/june/20260611_yp_prevention_revolution",
     tags: ["Philippines", "Youth", "HIV Prevention", "Community-Led"],
+  },
+  {
+    id: "ph-hiv-surveillance-q3-2026",
+    title: "2026 Q3 HIV/AIDS Surveillance: 4,400 New Cases",
+    org: "Department of Health Epidemiology Bureau / ABS-CBN News",
+    category: "hiv-services",
+    description: "DOH recorded 4,400 new HIV cases from July to September 2026, or 48 new cases per day, up from 2,994 in the second quarter. Most new cases were among people aged 15-24 (31%) and 25-34 (45%). Sexual contact remained the primary mode of transmission, while stigma and access to testing remain persistent barriers.",
+    cover: "https://od2-image-api.abs-cbn.com/prod/20261201081256/91a4c9e11a876205797b3e6d7a68b8b610d22ad0fe93ae7238c484c28b9e394d.png?w=1200&h=800",
+    link: "https://www.abs-cbn.com/news/health-science/2026/12/1/doh-records-4-400-new-hiv-cases-in-q3-of-2026-1711",
+    tags: ["Philippines", "Surveillance", "Data", "HIV", "2026"],
+    featured: true,
+  },
+  {
+    id: "unaids-global-aids-update-2026",
+    title: "UNAIDS Global AIDS Update 2026: Ending AIDS Starts with Access",
+    org: "UNAIDS",
+    category: "hiv-services",
+    description: "The November 2026 report warns that HIV prevention programmes have been dismantled, community services have closed, and countries face growing challenges in sustaining HIV responses. It documents the access gap across prevention, treatment, and community-led services and sets out what is needed to reach the 2030 targets.",
+    pdf: "https://www.unaids.org/sites/default/files/2026-11/2026-WAD-report_0.pdf",
+    link: "https://www.unaids.org/en/resources/documents/2026/2026-WAD-report",
+    tags: ["UNAIDS", "HIV", "Global", "Access", "Report"],
+    featured: true,
+  },
+  {
+    id: "unaids-asia-pacific-fact-sheet-2026",
+    title: "UNAIDS 2026 Asia-Pacific Fact Sheet",
+    org: "UNAIDS",
+    category: "hiv-services",
+    description: "A regional snapshot accompanying the 2026 Global AIDS Update, covering HIV incidence, treatment coverage, prevention gaps, and the impact of funding cuts across Asia and the Pacific.",
+    pdf: "https://www.unaids.org/sites/default/files/2026-11/2026-WAD-report-asia-pacific_en.pdf",
+    link: "https://www.unaids.org/en/resources/documents/2026/2026-WAD-report",
+    tags: ["Asia-Pacific", "HIV", "Data", "UNAIDS"],
   },
 ];
