@@ -439,4 +439,11 @@ The rules help maintain stable, high-quality AffordaWeb projects.
 - **app/page.tsx**: The Colors of Inclusion popup code remains in place but is inert because its expiry (`2026-12-07T00:00:00+08:00`) has passed; no replacement popup was requested.
 - Source policy: official organizer/agency pages plus reputable event listings (Comedy Manila/HangHut, What's On Manila, Roots of Health, ILGA World, CAMP Pag-ayo). Only current, verifiable items were added.
 
+### January-March 2027 Philippines Event Search - 2026-12-13
+- Rule: only Philippines-based events. International listings (Auckland Pride, Bangkok conferences, ILGA World in Buenos Aires, etc.) were excluded even when they appeared in regional event searches.
+- **events.ts**: Added SUGBO FIESTA: Sinulog Weekend Kickoff with CUESHÉ (Jan 15, 2027, Social Park Avenue, Cebu City; PHP 800 pre-selling / PHP 1,000 walk-in per Ticketmelon; drag troupe Big Fat Divas among the performers; category Social, not featured) and Sinulog Drag Weekend 2027 (Jan 16-17, 2027, Onyx Superclub, Censored and other Cebu clubs; recurring GayOut listing for the Dragdagulan/Slaynulog/Drag Rhapsody circuit, with exact 2027 lineups pending venue announcements; category Cultural, not featured). Downloaded the official Ticketmelon poster to `public/images/events/sugbo-fiesta-2027.jpg`; the Sinulog drag listing uses a locally authored SVG at `public/images/events/sinulog-drag-weekend-2027.svg` because no 2027 event artwork exists yet.
+- Not added: ALL SORTS by Queer Safe Spaces PH (Jan 16, 2027, Makati) because its HangHut event page 404s and QSS's ticketing profile says nothing is on sale; Cebu Grand Pride Parade 2027 and Davao Pride 2027 because they fall in June; CAMP Pag-ayo 2027 Q1 HCT batches because they are already in `data/trainings.ts`; non-queer Q1 fixtures (Panagbenga, Heathers, Chicago, etc.). Sinulog Grand Parade itself is a religious/cultural festival, not an LGBTQIA+ event, so it was not listed separately.
+- Note: the Q1 2027 queer calendar is genuinely thin as of December 13, 2026; most Manila drag producers have not announced January-March dates yet.
+- Source policy: official organizer/ticketing pages (Ticketmelon, Sinulog Foundation) plus reputable listings (GayOut, Rappler, Philstar/The Freeman, Proud Bisaya Bai). Only Philippines-based, verifiable items were added.
+
 
