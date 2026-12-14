@@ -209,7 +209,7 @@ export const ALL_RESOURCES: Resource[] = [
     org: "Human Rights Watch",
     category: "advocacy-rights",
     description: "A February 2026 legal explainer on the Supreme Court ruling that Article 148 can protect a same-sex partner's contributions to jointly acquired property. This is general information, not legal advice.",
-    cover: "https://www.hrw.org/sites/default/files/styles/embed_xxl/public/media_2026/02/202602lgbt_philippines_same_sex_couples.JPG?itok=xygL56-U",
+    cover: "/images/resources/hrw-same-sex-property-2026.jpg",
     link: "https://www.hrw.org/news/2026/02/17/philippine-supreme-court-grants-property-rights-to-same-sex-couples",
     tags: ["Philippines", "Property Rights", "Same-Sex Couples"],
   },

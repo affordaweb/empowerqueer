@@ -48,7 +48,7 @@ export const ALL_TRAININGS: Training[] = [
     format: "Online / Self-Directed",
     duration: "Self-directed",
     cost: "Free",
-    cover: "https://rainbowresearchhub.up.edu.ph/wp-content/uploads/2023/06/UP-RRH-Thumbnail-01-1024x576.png",
+    cover: "/images/trainings/up-rrh-anong-bet-mo.png",
     link: "https://rainbowresearchhub.up.edu.ph/resources/anong-bet-mo-girl-boy-bakla-tomboy-a-sogie-training/",
     tags: ["SOGIESC", "Wellbeing", "Inclusion", "Philippines", "Self-Directed"],
     featured: true,
