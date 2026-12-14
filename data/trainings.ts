@@ -13,7 +13,7 @@ export interface Training {
   featured?: boolean;
 }
 
-// Current scheduled, on-demand, and self-paced programs verified December 4, 2026.
+// Current scheduled, on-demand, and self-paced programs verified December 13, 2026.
 export const ALL_TRAININGS: Training[] = [
   {
     id: "camp-hct-2027-q1",

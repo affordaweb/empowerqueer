@@ -17,49 +17,8 @@ export interface Event {
   ongoing?: boolean;
 }
 
-// Verified against official organizer pages and reputable news sources on December 4, 2026.
+// Verified against official organizer pages and reputable news sources on December 13, 2026.
 export const ALL_EVENTS: Event[] = [
-  {
-    id: "colors-of-inclusion-2026",
-    title: "Colors of Inclusion: Pixels of Resilience",
-    dateISO: "2026-12-06",
-    dateDisplay: "December 6, 2026",
-    time: "Program schedule to be announced by the organizer",
-    location: "Espasyo by Wagayway Equality, 3rd Floor, Golden Core Building, Nueva Villa, Alangilan, Batangas City",
-    description: "A World AIDS Day 2026 digital poster contest and art gathering inviting artists, advocates, students, and allies to challenge stigma and promote access to HIV prevention, testing, treatment, and quality healthcare. This year's theme is \"Ending AIDS Starts with Access.\" No need to be a pro - just bring your heart and creativity.",
-    category: "Cultural",
-    tags: ["World AIDS Day", "Digital Art", "Batangas City", "HIV Stigma", "Youth"],
-    image: "/images/events/colors-of-inclusion-2026.svg",
-    link: "https://forms.gle/nRPAUMMZmzWGuEpd6",
-    featured: true,
-  },
-  {
-    id: "human-rights-day-2026",
-    title: "Human Rights Day 2026",
-    dateISO: "2026-12-10",
-    dateDisplay: "December 10, 2026",
-    time: "Local activities to be announced",
-    location: "Philippines and worldwide",
-    description: "The annual United Nations observance marks the adoption of the Universal Declaration of Human Rights and offers communities a platform to affirm dignity, equality, and the human rights of LGBTQIA+ people.",
-    category: "Advocacy",
-    tags: ["Human Rights", "Equality", "United Nations", "LGBTQIA+ Rights"],
-    image: "/images/gallery/HUMAN-RIGHTS-101-by-Wagayway-Equality.jpg",
-    link: "https://www.un.org/en/observances/human-rights-day",
-  },
-  {
-    id: "rampa-o-bawi-2026",
-    title: "Rampa O Bawi: Christmas Party-Party!",
-    dateISO: "2026-12-11",
-    dateDisplay: "December 11, 2026",
-    time: "7:00 PM - 10:00 PM",
-    location: "Rampa Club, Quezon City",
-    description: "Adonis Production House closes the year with a Christmas drag party headlined by Precious Paula Nicole, Brigiding, Arizona Brandy, Khianna, Katana, and Maureen Biology, with Edsa Xxtra and Kieffy Nicole. Host Buknoy Gonzales leads an evening of performances, parlor games, and raffle prizes. Tickets start at PHP 1,000.",
-    category: "Social",
-    tags: ["Drag", "Christmas", "Quezon City", "Party"],
-    image: "https://v2-veent.sgp1.cdn.digitaloceanspaces.com/media/production/01e77947-8d98-4663-b2e5-f417e0d9c0a8.webp",
-    link: "https://rampaobawi.veent.net/",
-    featured: true,
-  },
   {
     id: "huling-talak-2026",
     title: "Huling Talak: The DRPH S4 Farewell Concert",
@@ -86,6 +45,20 @@ export const ALL_EVENTS: Event[] = [
     tags: ["Drag", "Concert", "Quezon City", "Year-End"],
     image: "https://homeekbdlldmeneqbslb.supabase.co/storage/v1/object/public/event-images/social/posts/event-all-out-2026-year-end-drag-concert/hero.jpg",
     link: "https://blog.ticketmaster.ph/music/all-out-2026-the-year-end-drag-concert-20945",
+    featured: true,
+  },
+  {
+    id: "baklang-kanal-christmas-special-2026",
+    title: "The Baklang Kanal: Christmas Special",
+    dateISO: "2026-12-19",
+    dateDisplay: "December 19, 2026",
+    time: "8:00 PM",
+    location: "The KoolPals Bar at the Cellar, Century Park Hotel, 599 P. Ocampo Street, Malate, Manila",
+    description: "Comedian Inah Evans headlines a Christmas edition of The Baklang Kanal, billed as \"Pamaskong Handog ni Inah Evans\" and presented by Comedy Manila. General admission is PHP 1,500; the official HangHut page listed the show as sold out as of December 13, so check the organizer page for updates.",
+    category: "Social",
+    tags: ["Stand-Up Comedy", "Christmas", "Manila", "Comedy Manila"],
+    image: "https://api.hanghut.com/storage/v1/object/public/event-covers/2d98efd5-518a-4673-b02b-38b2f358b726/1794205880031-1fb9928c-a636-405d-816e-181b557c791b.jpg",
+    link: "https://comedymanila.hanghut.com/events/the-baklang-kanal-christmas-special",
     featured: true,
   },
   {

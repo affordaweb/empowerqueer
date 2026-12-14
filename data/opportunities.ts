@@ -12,7 +12,7 @@ export interface Opportunity {
   featured?: boolean;
 }
 
-// Open opportunities verified on official sources December 4, 2026.
+// Open opportunities verified on official sources December 13, 2026.
 export const ALL_OPPORTUNITIES: Opportunity[] = [
   {
     id: "roots-of-health-clinic-physician-2026",
@@ -48,6 +48,31 @@ export const ALL_OPPORTUNITIES: Opportunity[] = [
     deadline: "Open - no closing date posted",
     link: "https://rootsofhealth.org/job-opening-hiv-program-landscape-analysis-consultant/",
     tags: ["Consultancy", "HIV", "Research", "Palawan"],
+  },
+  {
+    id: "roots-of-health-hiv-clinic-encoder-2026",
+    title: "HIV Clinic Encoder",
+    org: "Roots of Health / Ugat ng Kalusugan",
+    category: "jobs",
+    description: "A full-time role encoding and maintaining client records in OHASIS, the DOH platform for HIV recording, monitoring, and reporting, at the UNK Primary Care HIV Facility. The encoder also supports PhilHealth claims processing, data verification, and clinic records management while working with the HIV, MEL, and Finance teams. Posted December 11, 2026.",
+    location: "Puerto Princesa City, Palawan",
+    deadline: "Open - no closing date posted",
+    cover: "https://rootsofhealth.org/wp-content/uploads/2026/12/HIV-encoder-1024x683.png",
+    link: "https://rootsofhealth.org/job-opening-hiv-clinic-encoder/",
+    tags: ["HIV", "Data", "OHASIS", "Palawan"],
+    featured: true,
+  },
+  {
+    id: "roots-of-health-hiv-programs-manager-2026",
+    title: "HIV Programs Manager",
+    org: "Roots of Health / Ugat ng Kalusugan",
+    category: "jobs",
+    description: "A Palawan-based leadership role overseeing the planning, implementation, and evaluation of Roots of Health's HIV/AIDS programs. The manager supervises HIV program coordinators, leads program design and stakeholder engagement, and ensures quality, compliance, and reporting across prevention, testing, treatment, and support services. Posted November 13, 2026.",
+    location: "Palawan, Philippines",
+    deadline: "Open - no closing date posted",
+    link: "https://rootsofhealth.org/job-opening-hiv-programs-manager/",
+    tags: ["HIV", "Program Management", "Leadership", "Palawan"],
+    featured: true,
   },
   {
     id: "loveyourself-medical-doctor-2026",
@@ -135,6 +160,19 @@ export const ALL_OPPORTUNITIES: Opportunity[] = [
     cover: "https://loveyourself.ph/wp-content/uploads/2020/10/Logo-LoveYourself.jpg",
     link: "https://loveyourself.ph/be-a-volunteer/",
     tags: ["Volunteer", "HIV", "SOGIESC", "Philippines"],
+    featured: true,
+  },
+  {
+    id: "ilga-world-2027-conference-session-call",
+    title: "Call for Session Proposals: 2027 ILGA World Conference",
+    org: "ILGA World",
+    category: "advocacy",
+    description: "ILGA World invites activists, researchers, member organisations, and allies to shape the programme of its 2027 conference in Buenos Aires, Argentina, taking place September 7-10, 2027. Proposals for workshops, panels, or roundtables are due January 15, 2027 at 23:59 CET, with decisions by March 2027. Applicants may also request participation support for up to two essential session contributors.",
+    location: "Buenos Aires, Argentina / Global",
+    deadline: "January 15, 2027, 23:59 CET",
+    cover: "https://ilga.org/wp-content/uploads/2026/12/ILGA_World_conference_session_proposal_ENG_ESP.png",
+    link: "https://ilga.org/news/ilga-world-conference-2027-propose-session/",
+    tags: ["Call for Proposals", "Conference", "Global", "Advocacy"],
     featured: true,
   },
   {

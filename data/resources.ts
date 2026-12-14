@@ -11,7 +11,7 @@ export interface Resource {
   featured?: boolean;
 }
 
-// Current Philippine-focused and durable resources verified December 4, 2026.
+// Current Philippine-focused and durable resources verified December 13, 2026.
 export const ALL_RESOURCES: Resource[] = [
   {
     id: "balangaw-learning-materials",
@@ -303,6 +303,17 @@ export const ALL_RESOURCES: Resource[] = [
     description: "A regularly updated country profile tracking Philippine laws and policies on SOGIESC discrimination, legal gender recognition, same-sex unions, and related developments, with news entries through November 2026.",
     link: "https://database.ilga.org/philippines-lgbti",
     tags: ["Philippines", "Law", "Policy", "Reference"],
+  },
+  {
+    id: "ilga-intersex-legal-mapping-report-2026",
+    title: "Intersex Legal Mapping Report (2026)",
+    org: "ILGA World",
+    category: "advocacy-rights",
+    description: "A December 10, 2026 report mapping laws affecting people on the grounds of their innate sex characteristics across all 193 UN Member States, with detailed analysis of more than 200 national and subnational measures in 38 countries. As of October 2026, only Cuba, Germany, Greece, Iceland, Malta, Portugal, and Spain had nationwide laws prohibiting medical interventions that modify intersex youth's sex characteristics without their free, prior, and fully informed consent.",
+    cover: "https://ilga.org/wp-content/uploads/2026/12/2026-ilmr-en-web-a.png",
+    link: "https://ilga.org/resources/2026-intersex-legal-mapping-report/",
+    tags: ["Intersex", "Bodily Autonomy", "Law", "Global", "Report"],
+    featured: true,
   },
   {
     id: "who-world-aids-day-2026",
